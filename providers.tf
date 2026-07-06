@@ -1,7 +1,7 @@
 # Terraform AWS Provider Configuration
 
 provider "aws" {
-  profile = "aws-admin"
+  profile = "terraform-unir"
 }
 
 terraform {
