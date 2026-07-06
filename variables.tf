@@ -12,7 +12,7 @@ variable "vpc_tags" {
   type        = map(string)
 
   default = {
-    "Name"        = "vpc-0002-us-east2",
+    "Name"        = "vpc-0001-us-east2",
     "Description" = "VPC name tag"
   }
 }
@@ -36,7 +36,7 @@ variable "internet_gateway_tags" {
   type        = map(string)
 
   default = {
-    "Name"        = "vpc-0002-ig-us-east2",
+    "Name"        = "vpc-0001-ig-us-east2",
     "Description" = "Internet Gateway to allow internet access to the public subnets"
   }
 }
@@ -47,7 +47,7 @@ variable "route_table_tags" {
   type        = map(string)
 
   default = {
-    "Name"        = "vpc-0002-us-east2-public-route-table",
+    "Name"        = "vpc-0001-us-east2-public-route-table",
     "Description" = "Public Route Table for internet access"
   }
 }
